@@ -2,6 +2,16 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
+export const met = {
+  title: "My Awesome Website",
+  description: "This is my amazing site",
+  icons: {
+    icon: "/favicon.ico", // public ফোল্ডার থেকে path
+  },
+};
+
+
+
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
